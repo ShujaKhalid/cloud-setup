@@ -3,7 +3,7 @@
 
 # # Install conda
 # bash Anaconda3-5.0.1-Linux-x86_64.sh -yes
-# export PATH="/home/%USER_NAME%/anaconda3/bin":$PATH # Where %USER_NAME% is your user name! 
+# export PATH="/home/%USER_NAME%/anaconda3/bin":$PATH # Where %USER_NAME% is your user name!
 # source ~/.bashrc
 
 # # Create a virtual environment
@@ -21,7 +21,7 @@ sudo apt-get install nvidia-384
 # export PATH=/usr/local/cuda-9.0/bin${PATH:+:${PATH}}
 # export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 
-# Download CUDA and CUDAnn
+# Download CUDA and cuDNN
 wget http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1604/x86_64/libcudnn7_7.1.1.5-1+cuda9.0_amd64.deb
 sudo dpkg -i libcudnn7_7.1.1.5-1+cuda9.0_amd64.deb
 sudo apt-get update
@@ -34,4 +34,4 @@ export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY
 
 # Note: Remember to reboot computer after completion!
 
-# Note: Add lines beginning with export to ~/.bashrc file 
+# Note: Add lines beginning with export to ~/.bashrc file
